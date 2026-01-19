@@ -54,7 +54,7 @@ namespace StudentGradeSystem
         {
             try
             {
-                // File paths
+                // File paths : Insert the proper file path before running the program
                 string studentFile = "C:\\Users\\syed.hasan\\Desktop\\C#_assignment\\C#_assignment\\assignment\\data\\students.txt";
                 string resultsFile = "C:\\Users\\syed.hasan\\Desktop\\C#_assignment\\C#_assignment\\assignment\\data\\results.txt";
                 string outputFile = "C:\\Users\\syed.hasan\\Desktop\\C#_assignment\\C#_assignment\\assignment\\data\\output.txt";
